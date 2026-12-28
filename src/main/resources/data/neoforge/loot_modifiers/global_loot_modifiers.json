@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "entries": [
+    "magicalmusic:desert_pyramid/raindrop",
+    "magicalmusic:jungle_temple/valse_triste",
+    "magicalmusic:simple_dungeon/durand_valse_1",
+    "magicalmusic:stronghold_corridor/ballade3",
+    "magicalmusic:end_city_treasure/raindrop",
+    "magicalmusic:end_city_treasure/valse_triste",
+    "magicalmusic:end_city_treasure/durand_valse_1",
+    "magicalmusic:end_city_treasure/ballade3",
+    "magicalmusic:woodland_mansion/raindrop",
+    "magicalmusic:woodland_mansion/valse_triste",
+    "magicalmusic:woodland_mansion/durand_valse_1",
+    "magicalmusic:woodland_mansion/ballade3"
+  ]
+}

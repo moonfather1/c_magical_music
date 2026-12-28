@@ -1,0 +1,7 @@
+{
+  "type": "magicalmusic:add_item",
+  "conditions": [],
+  "loot_table": "minecraft:chests/woodland_mansion",
+  "item": "magicalmusic:music_disc_raindrop",
+  "chance": 0.19
+}

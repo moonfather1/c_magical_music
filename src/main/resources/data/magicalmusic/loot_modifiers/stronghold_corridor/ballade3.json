@@ -1,0 +1,7 @@
+{
+  "type": "magicalmusic:add_item",
+  "conditions": [],
+  "loot_table": "minecraft:chests/stronghold_corridor",
+  "item": "magicalmusic:music_disc_ballade3",
+  "chance": 0.37
+}

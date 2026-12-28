@@ -1,0 +1,7 @@
+{
+  "type": "magicalmusic:add_item",
+  "conditions": [],
+  "loot_table": "minecraft:chests/end_city_treasure",
+  "item": "magicalmusic:music_disc_ballade3",
+  "chance": 0.11
+}

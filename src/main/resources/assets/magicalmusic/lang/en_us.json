@@ -6,5 +6,10 @@
   "item.magicalmusic.music_disc_durand_valse_1": "Magical Disc",
   "jukebox_song.magicalmusic.durand_valse_1": "Auguste Durand - Valse No. 1",
   "item.magicalmusic.music_disc_ballade3": "Magical Disc",
-  "jukebox_song.magicalmusic.ballade3": "Frédéric Chopin - Ballade No. 3"
+  "jukebox_song.magicalmusic.ballade3": "Frédéric Chopin - Ballade No. 3",
+  "magicalmusic.configuration.title": "Magical Music",
+  "magicalmusic.configuration.section.magicalmusic.common.toml": "General",
+  "magicalmusic.configuration.section.magicalmusic.common.toml.title": "Magical Music",
+  "magicalmusic.configuration.discLootChanceMultiplier": "Disc loot chance multiplier",
+  "magicalmusic.configuration.discLootChanceMultiplier.tooltip": "Multiplies the chance of finding this mod's discs in loot chests. 1 is the default rate, 2 is twice as often, 0 means never."
 }

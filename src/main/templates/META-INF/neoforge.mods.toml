@@ -9,7 +9,7 @@ displayName="${mod_name}"
 authors="MoonFather"
 logoFile="logo.png"
 description='''
-Adds four music discs with classical piano recordings.
+Adds four music discs with classical piano recordings, found in loot chests.
 '''
 
 [[dependencies.${mod_id}]]

@@ -1,0 +1,7 @@
+{
+  "type": "magicalmusic:add_item",
+  "conditions": [],
+  "loot_table": "minecraft:chests/jungle_temple",
+  "item": "magicalmusic:music_disc_valse_triste",
+  "chance": 0.33
+}
