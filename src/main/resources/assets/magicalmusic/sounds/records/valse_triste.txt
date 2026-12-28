@@ -8,3 +8,4 @@ url: https://musopen.org/music/16892-valse-triste/
 
 license on musopen.org:  https://creativecommons.org/licenses/by/3.0/
 alteration done: stereo->mono (minecraft mods need that)
+alteration done: volume raised

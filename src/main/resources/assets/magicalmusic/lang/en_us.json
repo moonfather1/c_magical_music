@@ -21,5 +21,6 @@
   "magicalmusic.tooltip.cooldown_minutes": "No effect for another %s minutes",
   "magicalmusic.tooltip.shift_for_more": "(shift for more info)",
   "magicalmusic.configuration.leaveBigOnesAt1Hp": "Disc 4 - leave big ones at 1 HP",
-  "magicalmusic.configuration.leaveBigOnesAt1Hp.tooltip": "Because author does not like spoilers, you need to look this up online if you really need to know. Or just leave it turned off."
+  "magicalmusic.configuration.leaveBigOnesAt1Hp.tooltip": "Because author does not like spoilers, you need to look this up online if you really need to know. Or just leave it turned off.",
+  "magicalmusic.message.another_disc_nearby": "Another magical disc is playing nearby, so this one will not exhibit its effects."
 }

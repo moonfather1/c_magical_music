@@ -9,3 +9,4 @@ url: https://musopen.org/music/4357-ballade-no-3-op-47/
 license on musopen.org:  https://creativecommons.org/publicdomain/mark/1.0/
 alteration done: stereo->mono (minecraft mods need that)
 alteration done: removed album art (minecraft has a problem with that)
+alteration done: volume raised

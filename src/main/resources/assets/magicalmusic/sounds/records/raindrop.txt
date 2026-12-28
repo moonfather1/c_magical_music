@@ -8,3 +8,4 @@ url: https://musopen.org/music/82-preludes-op-28/
 
 license on musopen.org:  https://creativecommons.org/publicdomain/mark/1.0/
 alteration done: stereo->mono (minecraft mods need that)
+alteration done: volume raised

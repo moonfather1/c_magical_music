@@ -17,10 +17,9 @@ public class DiscState
     private static final String EFFECT_START = "effect_start";
     private static final String ACTIVE = "active";
 
-    /** Called once, when a song starts. Decides whether there will be an effect until the song ends. */
-    public static void beginPlayback(ItemStack disc, int cooldownSeconds, long gameTime)
+    /** Called once, when a song starts. Cooldown only starts if there will be an effect. */
+    public static void beginPlayback(ItemStack disc, boolean active, long gameTime)
     {
-        boolean active = getRemainingCooldownSeconds(disc, cooldownSeconds, gameTime) == 0;
         CustomData.update(DataComponents.CUSTOM_DATA, disc, tag ->
         {
             CompoundTag ours = tag.getCompound(ROOT);

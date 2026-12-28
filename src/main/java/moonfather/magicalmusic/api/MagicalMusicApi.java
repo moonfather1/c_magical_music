@@ -16,6 +16,8 @@ public final class MagicalMusicApi
      * <p>
      * Item tooltip shows the text with translation key {@code jukebox_song.<namespace>.<path>.effect}.
      * If the song already has an effect, the new one replaces it.
+     * <p>
+     * The disc plays without its effect if it is on cooldown, or if another disc with an effect is already playing within 32 blocks.
      *
      * @param song            the song, not the disc item. every disc with that song will have the effect
      * @param cooldownSeconds after the effect starts, this many seconds must pass before the same disc can have an effect again. 0 for no cooldown
