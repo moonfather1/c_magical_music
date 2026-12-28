@@ -9,7 +9,7 @@ displayName="${mod_name}"
 authors="MoonFather"
 logoFile="logo.png"
 description='''
-Adds four music discs with classical piano recordings, found in loot chests.
+Adds four music discs to loot chests. When played in a jukebox, each has a special effect on the surrounding area.
 '''
 
 [[dependencies.${mod_id}]]

@@ -11,5 +11,15 @@
   "magicalmusic.configuration.section.magicalmusic.common.toml": "General",
   "magicalmusic.configuration.section.magicalmusic.common.toml.title": "Magical Music",
   "magicalmusic.configuration.discLootChanceMultiplier": "Disc loot chance multiplier",
-  "magicalmusic.configuration.discLootChanceMultiplier.tooltip": "Multiplies the chance of finding this mod's discs in loot chests. 1 is the default rate, 2 is twice as often, 0 means never."
+  "magicalmusic.configuration.discLootChanceMultiplier.tooltip": "Multiplies the chance of finding this mod's discs in loot chests. 1 is the default rate, 2 is twice as often, 0 means never.",
+  "jukebox_song.magicalmusic.raindrop.effect": "Boosts growth of nearby crops.",
+  "jukebox_song.magicalmusic.valse_triste.effect": "Clears the skies.",
+  "jukebox_song.magicalmusic.durand_valse_1.effect": "Protects nearby players and animals.",
+  "jukebox_song.magicalmusic.ballade3.effect": "Destroys undead in a large area.",
+  "magicalmusic.message.cooldown": "That magical disc is on cooldown and will not exhibit its effects for a while.",
+  "magicalmusic.tooltip.cooldown_seconds": "No effect for another %s seconds",
+  "magicalmusic.tooltip.cooldown_minutes": "No effect for another %s minutes",
+  "magicalmusic.tooltip.shift_for_more": "(shift for more info)",
+  "magicalmusic.configuration.leaveBigOnesAt1Hp": "Disc 4 - leave big ones at 1 HP",
+  "magicalmusic.configuration.leaveBigOnesAt1Hp.tooltip": "Because author does not like spoilers, you need to look this up online if you really need to know. Or just leave it turned off."
 }

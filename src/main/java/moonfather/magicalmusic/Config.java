@@ -12,5 +12,10 @@ public class Config
             .translation("magicalmusic.configuration.discLootChanceMultiplier")
             .defineInRange("discLootChanceMultiplier", 1.0, 0.0, 100.0);
 
+    public static final ModConfigSpec.BooleanValue LEAVE_UNDEAD_BOSSES_AT_1_HP = BUILDER
+            .comment("Because author does not like spoilers, you need to look this up online if you really need to know. Or just leave it turned off.")
+            .translation("magicalmusic.configuration.leaveBigOnesAt1Hp")
+            .define("leaveBigOnesAt1Hp", false);
+
     public static final ModConfigSpec SPEC = BUILDER.build();
 }

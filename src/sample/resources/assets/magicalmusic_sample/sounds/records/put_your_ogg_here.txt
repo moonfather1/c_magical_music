@@ -1,0 +1,19 @@
+This sample borrows a sound from vanilla, so there is no music file here. To use your own:
+
+1. Put my_song.ogg in this folder.
+   It has to be Ogg Vorbis, and it has to be MONO. The game plays stereo files at full volume
+   regardless of distance. Remove cover art too; the game can't play a file that has it.
+   This does all of that:
+       ffmpeg -i input.mp3 -vn -ac 1 -c:a libvorbis -q:a 5 my_song.ogg
+
+2. Create assets/magicalmusic_sample/sounds.json:
+       {
+         "music_disc.my_song": {
+           "sounds": [ { "name": "magicalmusic_sample:records/my_song", "stream": true } ]
+         }
+       }
+
+3. Register a sound event named "music_disc.my_song". See ModSounds in the main mod.
+
+4. In data/magicalmusic_sample/jukebox_song/sample.json, set "sound_event" to
+   "magicalmusic_sample:music_disc.my_song" and "length_in_seconds" to the length of your file.

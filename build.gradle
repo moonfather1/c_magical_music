@@ -1,69 +1,87 @@
 plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.152'
-    id 'idea'
 }
 
-version = mod_version
-group = mod_group_id
+// Mods are listed in gradle.properties ("mods=..."). Each one lives in src/<name>
+// and has its own <name>_mod_id, <name>_mod_version... in that same file.
+// You shouldn't need to touch this file to add a mod.
+def modNames = mods.split(',')*.trim()
 
-base {
-    archivesName = "${mod_id}-neoforge-${minecraft_version}"
-}
-
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
-
-neoForge {
-    version = project.neo_version
-
-    parchment {
-        mappingsVersion = project.parchment_mappings_version
-        minecraftVersion = project.parchment_minecraft_version
-    }
-
-    runs {
-        client {
-            client()
-        }
-        server {
-            server()
-            programArgument '--nogui'
-        }
-    }
-
-    mods {
-        "${mod_id}" {
-            sourceSet(sourceSets.main)
-        }
-    }
-}
-
-// Fills in the ${...} placeholders in neoforge.mods.toml from gradle.properties.
-var generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
-    var replaceProperties = [
-            minecraft_version_range: minecraft_version_range,
-            neo_version_range      : neo_version_range,
-            loader_version_range   : loader_version_range,
-            mod_id                 : mod_id,
-            mod_name               : mod_name,
-            mod_license            : mod_license,
-            mod_version            : mod_version,
-    ]
-    inputs.properties replaceProperties
-    expand replaceProperties
-    from 'src/main/templates'
-    into 'build/generated/sources/modMetadata'
-}
-sourceSets.main.resources.srcDir generateModMetadata
-neoForge.ideSyncTask generateModMetadata
+java.toolchain.languageVersion = JavaLanguageVersion.of(java_version as int)
 
 tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
-idea {
-    module {
-        downloadSources = true
-        downloadJavadoc = true
+neoForge {
+    version = neo_version
+
+    parchment {
+        minecraftVersion = parchment_minecraft_version
+        mappingsVersion = parchment_mappings_version
     }
+
+    // client and server start the game with all the mods loaded
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        // configured below: only the sample addon, to check that it works without the main mod
+        clientSampleOnly { client(); gameDirectory = file('run-sample-only') }
+
+        configureEach { logLevel = org.slf4j.event.Level.DEBUG }
+    }
+}
+
+////////////////// the same few steps for every mod //////////////////
+
+modNames.each { name ->
+    def modId = property("${name}_mod_id")
+    def modVersion = property("${name}_mod_version")
+
+    // 1. src/<name>/java and src/<name>/resources, with minecraft available to the code
+    def sources = sourceSets.maybeCreate(name)
+    neoForge.addModdingDependenciesTo(sources)
+
+    // 2. tell the game that this folder is a mod, and add it to runClient and runServer
+    neoForge.mods.create(modId) { sourceSet(sources) }
+    sourceSets.main.runtimeClasspath += sources.output
+
+    // 3. fill in ${...} values in src/<name>/templates (neoforge.mods.toml)
+    def values = [
+            mod_id                 : modId,
+            mod_version            : modVersion,
+            mod_name               : property("${name}_mod_name"),
+            mod_license            : property("${name}_mod_license"),
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            minecraft_version_range: minecraft_version_range
+    ]
+    def fillTemplates = tasks.register("${name}Templates", ProcessResources) {
+        inputs.properties values
+        expand values
+        from "src/$name/templates"
+        into "build/generated/templates/$name"
+    }
+    sources.resources.srcDir fillTemplates
+    neoForge.ideSyncTask fillTemplates
+
+    // 4. make the jar
+    def modJar = tasks.register("${name}Jar", Jar) {
+        archiveFileName = "$modId--mc$minecraft_version--neoforge--${modVersion}.jar"
+        from sources.output
+    }
+    assemble.dependsOn modJar
+}
+
+// gradle's own jar task; replaced by the ones above
+jar.enabled = false
+
+// has to stay below the loop, which creates sampleCompileOnly and such
+apply from: 'dependencies.gradle'
+
+// main mod must not be on the classpath here, or this would prove nothing
+neoForge.runs.named('clientSampleOnly') {
+    sourceSet = sourceSets.sample
+    loadedMods = [neoForge.mods.getByName(sample_mod_id)]
 }

@@ -1,0 +1,7 @@
+// Libraries, separately for each mod: <name>CompileOnly, <name>Implementation...
+
+dependencies {
+    // The sample addon can use the main mod's code, but doesn't need it in order to run.
+    // In your own project this would be a compileOnly dependency on the published jar.
+    sampleCompileOnly sourceSets.main.output
+}

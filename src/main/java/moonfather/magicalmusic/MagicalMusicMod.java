@@ -18,6 +18,7 @@ public class MagicalMusicMod
         ModItems.ITEMS.register(modBus);
         ModLootModifiers.LOOT_MODIFIERS.register(modBus);
         container.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        ModSongs.registerEffects();
         modBus.addListener(MagicalMusicMod::addToCreativeTabs);
     }
 
