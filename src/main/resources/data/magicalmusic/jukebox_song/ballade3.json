@@ -1,0 +1,8 @@
+{
+  "sound_event": "magicalmusic:music_disc.ballade3",
+  "description": {
+    "translate": "jukebox_song.magicalmusic.ballade3"
+  },
+  "length_in_seconds": 507.1,
+  "comparator_output": 4
+}

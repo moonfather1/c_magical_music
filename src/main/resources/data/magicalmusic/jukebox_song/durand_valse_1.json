@@ -1,0 +1,8 @@
+{
+  "sound_event": "magicalmusic:music_disc.durand_valse_1",
+  "description": {
+    "translate": "jukebox_song.magicalmusic.durand_valse_1"
+  },
+  "length_in_seconds": 253.2,
+  "comparator_output": 3
+}

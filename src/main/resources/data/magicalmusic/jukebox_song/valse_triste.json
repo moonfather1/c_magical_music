@@ -1,0 +1,8 @@
+{
+  "sound_event": "magicalmusic:music_disc.valse_triste",
+  "description": {
+    "translate": "jukebox_song.magicalmusic.valse_triste"
+  },
+  "length_in_seconds": 157.1,
+  "comparator_output": 2
+}

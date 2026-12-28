@@ -1,0 +1,34 @@
+{
+  "music_disc.raindrop": {
+    "sounds": [
+      {
+        "name": "magicalmusic:records/raindrop",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.valse_triste": {
+    "sounds": [
+      {
+        "name": "magicalmusic:records/valse_triste",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.durand_valse_1": {
+    "sounds": [
+      {
+        "name": "magicalmusic:records/durand_valse_1",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.ballade3": {
+    "sounds": [
+      {
+        "name": "magicalmusic:records/ballade3",
+        "stream": true
+      }
+    ]
+  }
+}
