@@ -4,3 +4,7 @@ composer: Auguste Durand
 performer: Markus Staab
 ---------------------
 url: https://musopen.org/music/24948-valse-no-1-op-83/
+---------------------
+
+license on musopen.org:  https://creativecommons.org/licenses/by/3.0/
+alteration done: stereo->mono (minecraft mods need that)
