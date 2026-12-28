@@ -1,0 +1,15 @@
+[
+{
+  "modid": "magicalmusic",
+  "name": "Magical music",
+  "description": "The mod adds several music disks to loot chests in the world. When played in a jukebox, the records will have a special effect on the surrounding area, but only once per day. Effects range from mundane (clearing the skies or boosting crop growth) to exotic (won't spoil here).",
+  "version": "0.83",
+  "mcversion": "1.12.2",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["MoonFather"],
+  "logoFile": "logo/logo.png",
+  "screenshots": [],
+  "dependencies": ["after:quark"]
+}
+]

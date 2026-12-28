@@ -1,0 +1,42 @@
+{
+	"record.raindrop": {
+		"category": "record",
+		"sounds": [
+			{
+				"name": "magicalmusic:records/raindrop",
+				"stream": true
+			}
+		],
+		"subtitle": "subtitle1"
+	},
+	"record.valse_triste": {
+		"category": "record",
+		"sounds": [
+			{
+				"name": "magicalmusic:records/valse_triste",
+				"stream": true
+			}
+		],
+		"subtitle": "subtitle2"
+	},
+	"record.durand_valse_1": {
+		"category": "record",
+		"sounds": [
+			{
+				"name": "magicalmusic:records/durand_valse_1",
+				"stream": true
+			}
+		],
+		"subtitle": "subtitle3"
+	},
+	"record.ballade3": {
+		"category": "record",
+		"sounds": [
+			{
+				"name": "magicalmusic:records/ballade3",
+				"stream": true
+			}
+		],
+		"subtitle": "subtitle4"
+	}
+}

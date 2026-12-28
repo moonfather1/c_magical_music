@@ -1,0 +1,31 @@
+subtitle1=A beautiful song starts playing
+subtitle2=A beautiful song starts playing
+subtitle3=A beautiful song starts playing
+subtitle4=A beautiful song starts playing
+
+musicalrelics.cooldown=Can't play for another %s seconds.
+musicalrelics.cooldown_days=Can't play for another %s days.
+magicalmusic.config.title=Configuring the best mod installed
+
+item.record.raindrop.name=Magical disc
+item.record.raindrop.desc=Raindrop
+item.record.raindrop.effect=Boosts growth of nearby crops.
+item.record.raindrop.source=Chopin's Raindrop prelude
+
+item.record.valse_triste.name=Magical disc
+item.record.valse_triste.desc=Valse triste
+item.record.valse_triste.effect=Clears the skies.
+item.record.valse_triste.source=Franz von Vecsey's Valse triste
+
+item.record.durand_valse_1.name=Magical disc
+item.record.durand_valse_1.desc=Valse #1
+item.record.durand_valse_1.effect=Life boost.
+item.record.durand_valse_1.source=Auguste Durand's Valse no. 1
+
+
+item.record.ballade3.name=Magical disc
+item.record.ballade3.desc=Ballade #3
+item.record.ballade3.effect=Destroys undead in a large area.
+item.record.ballade3.source=Chopin's Ballade no. 3
+
+shiftformoreinfo=(shift for more info)
